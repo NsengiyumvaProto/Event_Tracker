@@ -1,0 +1,54 @@
+body {
+  background: #f4f6f9;
+  font-family: "Segoe UI", "Roboto", Arial, sans-serif;
+}
+
+.card {
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+}
+
+.card-header,
+.navbar,
+.btn-primary,
+.btn-success,
+.btn-danger,
+.btn-warning {
+  border-radius: 12px 12px 0 0;
+}
+
+.table th,
+.table td {
+  vertical-align: middle !important;
+}
+
+.btn-group .btn {
+  margin-right: 4px;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.alert {
+  border-radius: 8px;
+}
+
+input,
+select,
+textarea {
+  border-radius: 6px !important;
+}
+
+.badge {
+  font-size: 1em;
+  padding: 0.5em 0.8em;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    margin-bottom: 1rem;
+  }
+}
